@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>using CSS selectors</title>
+    <style>
+        * {background-color: black; color:white}
+        .heading {color: red; font-size: 20px;}
+        .content {color:#23AB7C; font-size: 16px;}
+        #main {color: rgb(120,200,150); font-size: 18px;}
+        div>p {color: blue; font-size: 14px;}
+        a:link {color: green;}
+        a:visited {color: orange;}
+        p:hover {color: yellow;}
+        div{width: 300px; height: 200px; background-color: gray; padding: 50px; margin-top: 10px; margin-left: 50px;}
+    </style>
+</head>
+<body>
+    <p id="main">This is a main paragraph.</p>
+    <h1>Heading1</h1>
+    <h2>Heading2</h2>
+    <h3>Heading3</h3>
+    <h4>Heading4</h4>
+    <h5>Heading5</h5>
+    <h6>Heading6</h6>
+    <p>This is a paragraph.</p>
+    <p class="heading">This is a heading paragraph.</p>
+    <p class="content">This is a content paragraph.</p>
+    <div>
+        <p>This is a paragraph inside a div.</p>
+    </div>
+    <p><a href="https://www.example.com" target="_blank">Visit Example</a></p>
+    <p><a href="https://www.google.com" target="_blank">Visit Google</a></p>
+</body>
+</html>
